@@ -1,0 +1,39 @@
+Active-HDL 15.0.261.9132 2026-01-09 23:11:53
+
+Elaboration top modules:
+Verilog Module                run
+
+
+-------------------------------------------------------------------------------------------------------
+Verilog Module          | Library             | Info | Compiler Version          | Compilation Options
+-------------------------------------------------------------------------------------------------------
+run                     | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+PipelinedProcessor      | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+decodeInst              | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+FetchStage              | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+IF_ID                   | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+DecodeStage             | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+ID_EX                   | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+ExecutionStage          | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+EX_Mem                  | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+MemoryStage             | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+MEM_WB                  | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+InstructionMemory       | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+PCControlUnit           | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+mux4x1                  | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+control_Unit            | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+PredicateComparator     | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+Extend                  | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+RegFile                 | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+HazardControlUnit       | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+Stall                   | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+ForwardingUnit          | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+ALU                     | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+DataMemory              | architectureproject |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+-------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------
+Library                 | Comment
+-------------------------------------------------------------------------------------------------------
+architectureproject     | None
+-------------------------------------------------------------------------------------------------------

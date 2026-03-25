@@ -1,0 +1,21 @@
+.\src\Top-Level Integration\PipelinedProcessor.v
+.\src\Control Logic\control_Unit.v
+.\src\Control Logic\PCControlUnit.v
+.\src\Pipeline Stages\Fetch.v
+.\src\Pipeline Stages\Decode.v
+.\src\Pipeline Stages\Execution.v
+.\src\Pipeline Stages\Memory.v
+.\src\Pipeline Registers (Buffers)\IF_ID.v
+.\src\Pipeline Registers (Buffers)\ID_EX.v
+.\src\Pipeline Registers (Buffers)\EX_MEM.v
+.\src\Pipeline Registers (Buffers)\MEM_WB.v
+.\src\Pipeline Control & Hazard Handling\ForwardingUnit.v
+.\src\Pipeline Control & Hazard Handling\StallUnit.v
+.\src\Pipeline Control & Hazard Handling\Hazard_ControlUnit.v
+.\src\Instruction Handling & Memory Components\decodeInst.v
+.\src\Instruction Handling & Memory Components\InstructionsMemory.v
+.\src\Instruction Handling & Memory Components\DataMemory.v
+.\src\Basic Functional Components\PredicateComparator.v
+.\src\Basic Functional Components\Extender.v
+.\src\Basic Functional Components\RegisterFile.v
+.\src\Basic Functional Components\ALU.v

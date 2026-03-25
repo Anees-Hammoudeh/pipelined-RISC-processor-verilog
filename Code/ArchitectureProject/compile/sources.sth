@@ -1,0 +1,23 @@
+[Files List]
+C:/Aldec/Active-HDL-Student-Edition/vlib/std/src/standard.vhd=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Instruction Handling & Memory Components/DataMemory.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Basic Functional Components/ALU.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Control & Hazard Handling/ForwardingUnit.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Control & Hazard Handling/StallUnit.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Control & Hazard Handling/Hazard_ControlUnit.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Basic Functional Components/RegisterFile.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Basic Functional Components/Extender.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Basic Functional Components/PredicateComparator.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Control Logic/control_Unit.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Instruction Handling & Memory Components/decodeInst.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Control Logic/PCControlUnit.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Instruction Handling & Memory Components/InstructionsMemory.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Registers (Buffers)/MEM_WB.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Stages/Memory.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Registers (Buffers)/EX_MEM.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Stages/Execution.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Registers (Buffers)/ID_EX.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Stages/Decode.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Registers (Buffers)/IF_ID.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Pipeline Stages/Fetch.v=S
+C:/Users/asus/Desktop/Architecture_Project/Code/ArchitectureProject/src/Top-Level Integration/PipelinedProcessor.v=S

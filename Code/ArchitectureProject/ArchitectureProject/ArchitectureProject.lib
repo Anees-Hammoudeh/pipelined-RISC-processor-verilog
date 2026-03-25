@@ -1,0 +1,552 @@
+timestamp=1767992553621
+
+[~A]
+C:/My_Designs/ArchProj/ArchProj/ArchitectureProject/src/PipelinedProcessor.v_MEM_WB.v_EX_MEM.v_ID_EX.v_IF_ID.v_DataMemory.v_InstructionsMemory.v_ControlUnit.v_PC_ControlUnit.v_Hazard_ControlUnit.v_killUnit.v_StallUnit.v_ForwardingUnit.v_Memory.v_Execution.v_Decode.v_Fetch.v_ALU.v_SplitInstruction.v_RegisterFile.v_Extender.v_Comparator.v=0*10014125*10022168
+C:/My_Designs/ArchProj/ArchitectureProject/src/ControlUnits/PC_ControlUnit.v=0*1858348*1859072
+C:/My_Designs/ArchProj/ArchitectureProject/src/Design/Comparator.v=0*2451504*2451962
+C:/My_Designs/ArchProj/ArchitectureProject/src/Memories/DataMemory.v=0*4704124*4705016
+C:/My_Designs/ArchProj/ArchitectureProject/src/PipelinedProcessor.v=0*4392978*4394478
+C:/My_Designs/ArchProj/ArchitectureProject/src/PipelinedProcessor.v_MEM_WB.v_EX_MEM.v_ID_EX.v_IF_ID.v_DataMemory.v_InstructionsMemory.v_ControlUnit.v_PC_ControlUnit.v_Hazard_ControlUnit.v_killUnit.v_StallUnit.v_ForwardingUnit.v_Memory.v_Execution.v_Decode.v_Fetch.v_ALU.v_SplitInstruction.v_RegisterFile.v_Extender.v_Comparator.v=0*6031938*6039908
+C:/My_Designs/ArchProj/ArchitectureProject/src/Stages/Decode.v=0*2596680*2598287
+C:/My_Designs/ArchProj/ArchitectureProject/src/Stages/Fetch.v=0*4980453*4981162
+C:/My_Designs/ArchProj/ArchitectureProject/src/Stages/Memory.v=0*53864*54446
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/EX_MEM.v=0*10199144*10199882
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/ID_EX.v=0*10194674*10195539
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/MEM_WB.v=0*10201260*10201902
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/ALU.v=0*10252061*10252975
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/Comparator.v=0*10225142*10225919
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/Extender.v=0*10227450*10228305
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/RegisterFile.v=0*10235062*10236065
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/SplitInstruction.v=0*10254553*10255592
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/ControlUnits/PC_ControlUnit.v=0*10293590*10294629
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/ForwardingUnit.v=0*10211531*10212241
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/Hazard_ControlUnit.v=0*10215816*10216450
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/StallUnit.v=0*10203256*10203913
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/killUnit.v=0*10207278*10207902
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Memories/DataMemory.v=0*10259576*10260575
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Memories/InstructionsMemory.v=0*10257189*10257972
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/PipelinedProcessor.v_MEM_WB.v_EX_MEM.v_ID_EX.v_IF_ID.v_DataMemory.v_InstructionsMemory.v_ControlUnit.v_PC_ControlUnit.v_Hazard_ControlUnit.v_killUnit.v_StallUnit.v_ForwardingUnit.v_Memory.v_Execution.v_Decode.v_Fetch.v_ALU.v_SplitInstruction.v_RegisterFile.v_Extender.v_Comparator.v=0*10160517*10169042
+C:/Users/Hp/Downloads/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Fetch.v=0*10296174*10296974
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/EX_MEM.v=0*10545167*10545969
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/ID_EX.v=0*10509647*10510560
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/Extender.v=0*10381401*10382272
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/RegisterFile.v=0*10614357*10615601
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/RegisterFile.v_ID_EX.v=0*10512571*10514095
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Control Logic/PCControlUnit.v=0*10661675*10662810
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Control Logic/control_Unit.v=0*10718586*10719929
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/ControlUnits/ControlUnit.v=0*10583533*10584617
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/ControlUnits/ControlUnit.v_Decode.v=0*10481171*10483161
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/ForwardingUnit.v=0*10519160*10519982
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Memories/DataMemory.v=0*10532719*10533766
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Memories/DataMemory.v_RegisterFile.v=0*10535853*10537508
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Pipeline Control & Hazard Handling/ForwardingUnit.v=0*10655441*10656566
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Pipeline Control & Hazard Handling/ForwardingUnit.v_StallUnit.v_control_Unit.v_MEM_WB.v_EX_MEM.v_ID_EX.v_IF_ID.v_PipelinedProcessor.v=0*10689249*10693465
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Pipeline Control & Hazard Handling/StallUnit.v=0*10638341*10639285
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Pipeline Stages/Decode.v=0*10725060*10726671
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/PipelinedProcessor.v=0*10595752*10597487
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/PipelinedProcessor.v_ControlUnit.v_PC_ControlUnit.v_Memory.v_Execution.v_Decode.v_Fetch.v_MEM_WB.v_EX_MEM.v_ID_EX.v_IF_ID.v_DataMemory.v_InstructionsMemory.v_Hazard_ControlUnit.v_StallUnit.v_ForwardingUnit.v_ALU.v_decodeInst.v_RegisterFile.v_Extender.v_PredicateComparator.v=0*10467410*10475831
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Decode.v=0*10602177*10603699
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Decode.v_PipelinedProcessor.v=0*10548333*10550964
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Execution.v=0*10617210*10617998
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Fetch.v=0*10484776*10485624
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Memory.v=0*10383760*10384513
+C:/Users/Hp/Downloads/Architecture_Project_v3/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Top-Level Integration/PipelinedProcessor.v_control_Unit.v_PCControlUnit.v_Fetch.v_Decode.v_Execution.v_Memory.v_IF_ID.v_ID_EX.v_EX_MEM.v_MEM_WB.v_ForwardingUnit.v_StallUnit.v_Hazard_ControlUnit.v_decodeInst.v_InstructionsMemory.v_DataMemory.v_PredicateComparator.v_Extender.v_RegisterFile.v_ALU.v=0*10736665*10746084
+C:/Users/asus/Desktop/New folder (2)/New folder (2)/Verilog_Code/ArchitectureProject/src/Top-Level Integration/PipelinedProcessor.v_control_Unit.v_PCControlUnit.v_Fetch.v_Decode.v_Execution.v_Memory.v_IF_ID.v_ID_EX.v_EX_MEM.v_MEM_WB.v_ForwardingUnit.v_StallUnit.v_Hazard_ControlUnit.v_decodeInst.v_InstructionsMemory.v_DataMemory.v_PredicateComparator.v_Extender.v_RegisterFile.v_ALU.v=0*10756718*10766056
+C:/Users/asus/Downloads/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/ALU.v=0*10042276*10043155
+C:/Users/asus/Downloads/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/RegisterFile.v=0*10070795*10071875
+C:/Users/asus/Downloads/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/SplitInstruction.v=0*10060379*10061495
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/EX_MEM.v=0*10320950*10321730
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/ID_EX.v=0*10316304*10317211
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Buffers/MEM_WB.v=0*10318710*10319378
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/RegisterFile.v=0*10372735*10373812
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Components/decodeInst.v=0*10298597*10299656
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/ControlUnits/ControlUnit.v=0*10347380*10348410
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/ControlUnits/PC_ControlUnit.v=0*10301612*10302677
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/ForwardingUnit.v=0*10339754*10340506
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/Hazard_ControlUnit.v=0*10357021*10357777
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/StallUnit.v=0*10335318*10336017
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Hazard & Forwarding/killUnit.v=0*10337510*10338176
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Memories/DataMemory.v=0*10328030*10329055
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Memories/InstructionsMemory.v=0*10330750*10331575
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Decode.v=0*10369522*10371038
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Execution.v=0*10325597*10326331
+C:/Users/asus/Downloads/Architecture_Project_v3/Architecture_Project/Architecture_Project/Architecture_Project/Verilog_Code/ArchitectureProject/src/Stages/Memory.v=0*10323287*10324018
+LastVerilogToplevel=ALU_tb
+ModifyID=875
+Version=74
+c:/My_Designs/ArchProj/ArchitectureProject/src/Buffers/EX_MEM.v=0*3607*4206
+c:/My_Designs/ArchProj/ArchitectureProject/src/Buffers/ID_EX.v=0*5299*6057
+c:/My_Designs/ArchProj/ArchitectureProject/src/Buffers/IF_ID.v=0*7055*7557
+c:/My_Designs/ArchProj/ArchitectureProject/src/Buffers/MEM_WB.v=0*2047*2550
+c:/My_Designs/ArchProj/ArchitectureProject/src/Buffers/MEM_WB.v_EX_MEM.v_ID_EX.v_IF_ID.v_DataMemory.v_InstructionsMemory.v_ControlUnit.v_PC_ControlUnit.v_Hazard_ControlUnit.v_killUnit.v_StallUnit.v_ForwardingUnit.v_Memory.v_Execution.v_Decode.v_Fetch.v_ALU.v_SplitInstruction.v_RegisterFile.v_Extender.v_Comparator.v=0*47048*52157
+c:/My_Designs/ArchProj/ArchitectureProject/src/ControlUnits/ControlUnit.v=0*11809*12530
+c:/My_Designs/ArchProj/ArchitectureProject/src/ControlUnits/PC_ControlUnit.v=0*13607*14315
+c:/My_Designs/ArchProj/ArchitectureProject/src/Design/ALU.v=0*27520*28099
+c:/My_Designs/ArchProj/ArchitectureProject/src/Design/Comparator.v=0*34212*34670
+c:/My_Designs/ArchProj/ArchitectureProject/src/Design/Extender.v=0*32623*33111
+c:/My_Designs/ArchProj/ArchitectureProject/src/Design/RegisterFile.v=0*30905*31541
+c:/My_Designs/ArchProj/ArchitectureProject/src/Design/SplitInstruction.v=0*29209*29769
+c:/My_Designs/ArchProj/ArchitectureProject/src/Hazard & Forwarding/ForwardingUnit.v=0*20431*21002
+c:/My_Designs/ArchProj/ArchitectureProject/src/Hazard & Forwarding/Hazard_ControlUnit.v=0*15455*16062
+c:/My_Designs/ArchProj/ArchitectureProject/src/Hazard & Forwarding/StallUnit.v=0*18784*19302
+c:/My_Designs/ArchProj/ArchitectureProject/src/Hazard & Forwarding/killUnit.v=0*17152*17701
+c:/My_Designs/ArchProj/ArchitectureProject/src/Memories/DataMemory.v=0*8556*9144
+c:/My_Designs/ArchProj/ArchitectureProject/src/Memories/InstructionsMemory.v=0*10130*10662
+c:/My_Designs/ArchProj/ArchitectureProject/src/Stages/Decode.v=0*38875*40210
+c:/My_Designs/ArchProj/ArchitectureProject/src/Stages/Execution.v=0*23932*24517
+c:/My_Designs/ArchProj/ArchitectureProject/src/Stages/Fetch.v=0*25727*26436
+c:/My_Designs/ArchProj/ArchitectureProject/src/Stages/Memory.v=0*22156*22738
+
+[~MFT]
+0=37|0ArchitectureProject.mgf|10766056|5568739
+1=70|1ArchitectureProject.mgf|37759427|37651545
+3=140|3ArchitectureProject.mgf|23973680|23897217
+
+[$root]
+A/$root=22|||1*37691546
+BinW64/$root=3*23925344
+SLP=3*23925459
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|c73a565f2ade592f8ac1c68f484c921634b724214148e6c6dc04db6f96f797ad
+
+[ALU]
+A/ALU=22|../src/Basic Functional Components/ALU.v|2|1*37740877
+BinW64/ALU=3*23954324
+R=../src/Basic Functional Components/ALU.v|2
+SLP=3*23955175
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b3eb40c25b2a3c0379c7730185183eecd5d8491ea0d3f0fe7c60fd300a46768f
+
+[ALU_tb]
+A/ALU_tb=22|../src/Basic Functional Components/ALU.v|20|1*37759427
+BinW64/ALU_tb=3*23972763
+R=../src/Basic Functional Components/ALU.v|20
+SLP=3*23973680
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b991c9f412e6706da1c2ecbb67c6e548216857519fb9fc2606ed06049f63b208
+
+[ALU_test]
+A/ALU_test=22|../src/Components/ALU.v|23|1*36215429
+BinW64/ALU_test=3*22903095
+R=../src/Components/ALU.v|23
+SLP=3*22904281
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|8044579493c78eebac7acb80f35f1b0e8e1a343e7c38e3fb4be78ef315d1c7df46838da501c37adbce73b286808d4b12
+
+[Comparator_EQ]
+A/Comparator_EQ=22|../src/Components/Comparator.v|2|1*36212256
+BinW64/Comparator_EQ=3*22900148
+R=../src/Components/Comparator.v|2
+SLP=3*22900625
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|e50d8152334f20d7602227b0407e5b8df53120ed12ed96fffc760da5b1fe932dac5cae2149fb9026bfde48e1baf2c0b0
+
+[DataMemory]
+A/DataMemory=22|../src/Instruction Handling & Memory Components/DataMemory.v|2|1*37742052
+BinW64/DataMemory=3*23955549
+R=../src/Instruction Handling & Memory Components/DataMemory.v|2
+SLP=3*23956469
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|ab5b04ae54b0797c38b8547f936232d99426d89c50ff4379bf89bab4c639842dcc474c2d086c0651dcc9877b2b13b7fe
+
+[DataMemory_tb]
+A/DataMemory_tb=22|../src/Instruction Handling & Memory Components/DataMemory.v|20|1*37752791
+BinW64/DataMemory_tb=3*23966073
+R=../src/Instruction Handling & Memory Components/DataMemory.v|20
+SLP=3*23967366
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|8fb37f63936acd13f781f4c25858a1a5063a6d62ca8edb92c20a1f78d8f4589b191efef7e52ac2233016008323e6d1b5
+
+[DataMemory_test]
+A/DataMemory_test=22|../src/Memories/DataMemory.v|31|1*36376071
+BinW64/DataMemory_test=3*23025770
+R=../src/Memories/DataMemory.v|31
+SLP=3*23027035
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|8fb37f63936acd13f781f4c25858a1a5b40f65565100aee631048d6e81d268b3324ce8346dd7f374cd15340a93ef4eb2
+
+[Data_MEM]
+A/Data_MEM=22|../src/Memories/DataMemory.v|2|1*36374210
+BinW64/Data_MEM=3*23024060
+R=../src/Memories/DataMemory.v|2
+SLP=3*23025190
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|c755077e6f9312e9364cb3c0949bade39ed115a994258b9890deca85a964a02000758804708b953f912cdb7a06a3a374
+
+[DecodeStage]
+A/DecodeStage=22|../src/Pipeline Stages/Decode.v|2|1*37706261
+BinW64/DecodeStage=3*23929475
+R=../src/Pipeline Stages/Decode.v|2
+SLP=3*23931733
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|2af9d01254f38a87cdd1d319fa5426700ae9e402b45b3656ca1c0a29eeede49d5e57ccb135c67b8a32158ea9d93b42f7
+
+[EX_MEM]
+A/EX_MEM=22|../src/Buffers/EX_MEM.v|1|1*36555535
+BinW64/EX_MEM=3*23167515
+R=../src/Buffers/EX_MEM.v|1
+SLP=3*23168287
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|43d35b59784bc6cf4cebe586776e70354c2a272139cd3d849e19b179724a3bd2
+
+[EX_Mem]
+A/EX_Mem=22|../src/Pipeline Registers (Buffers)/EX_MEM.v|2|1*37717491
+BinW64/EX_Mem=3*23935619
+R=../src/Pipeline Registers (Buffers)/EX_MEM.v|2
+SLP=3*23936267
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|5cccd21d2332114186f10e10b030c5210630bac99b223325ddd024860d42032e
+
+[ExecutionStage]
+A/ExecutionStage=22|../src/Pipeline Stages/Execution.v|2|1*37715137
+BinW64/ExecutionStage=3*23934487
+R=../src/Pipeline Stages/Execution.v|2
+SLP=3*23935230
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|266081a6608c73692851bae5a1d16f828d5d5e5ad640df3cf6caa96d82629e43bbc36fc9428c9336133d84a8a7dd2094
+
+[Extend]
+A/Extend=22|../src/Basic Functional Components/Extender.v|2|1*37735203
+BinW64/Extend=3*23950468
+R=../src/Basic Functional Components/Extender.v|2
+SLP=3*23951109
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|41fc5d3bf2a6cc1166b5b68f27f613e81547cf753089ced6e3af9527fe3f82f4
+
+[Extender_tb]
+A/Extender_tb=22|../src/Basic Functional Components/Extender.v|15|1*37756054
+BinW64/Extender_tb=3*23969425
+R=../src/Basic Functional Components/Extender.v|15
+SLP=3*23970397
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|4740e66c6a87f3c0e307d1b3f8a8c5ee200863a5e70f86cf6193e34eaff239dfd08aaacf27093c9e21bdd9cefcec4deb
+
+[Extender_test]
+A/Extender_test=22|../src/Components/Extender.v|14|1*36220922
+BinW64/Extender_test=3*22908692
+R=../src/Components/Extender.v|14
+SLP=3*22909551
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|6e395acac596916f94284d080222f2ba177af095d577d0b9556c6c3db5077d90a700ee40a3cecc8ec48f050085461f46
+
+[FetchStage]
+A/FetchStage=22|../src/Pipeline Stages/Fetch.v|2|1*37702438
+BinW64/FetchStage=3*23927512
+R=../src/Pipeline Stages/Fetch.v|2
+SLP=3*23928307
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|049b3166e4cfad98b5b673954bdfce008678b0d02a1060dbdfe560e29cd3b6d54ce554cdf7ded61e2a909e0a2defad00
+
+[ForwardingUnit]
+A/ForwardingUnit=22|../src/Pipeline Control & Hazard Handling/ForwardingUnit.v|2|1*37743896
+BinW64/ForwardingUnit=3*23956905
+R=../src/Pipeline Control & Hazard Handling/ForwardingUnit.v|2
+SLP=3*23958018
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|d86ca2367e69730b0f96301eefc4e5bc897d4648d1a1f3f109b6923b61bd98d54a9e5e01783611159707922627f00904
+
+[ForwardingUnit_tb]
+A/ForwardingUnit_tb=22|../src/Pipeline Control & Hazard Handling/ForwardingUnit.v|15|1*37745494
+BinW64/ForwardingUnit_tb=3*23958606
+R=../src/Pipeline Control & Hazard Handling/ForwardingUnit.v|15
+SLP=3*23959662
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|d86ca2367e69730b0f96301eefc4e5bce4c2c0c85d42d6573a44d1810a6c486897d9be5441b9fd1f116ef4baf132545f
+
+[Forwarding_Unit]
+A/Forwarding_Unit=22|../src/Hazard & Forwarding/ForwardingUnit.v|2|1*36564910
+BinW64/Forwarding_Unit=3*23173340
+R=../src/Hazard & Forwarding/ForwardingUnit.v|2
+SLP=3*23174037
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|7f3ac40228a8d4896b20da3b9b7259440141332af138381fc8868bb8439c49a9925de0ea86afe4f2cdb0e569fe51a649
+
+[HazardControlUnit]
+A/HazardControlUnit=22|../src/Pipeline Control & Hazard Handling/Hazard_ControlUnit.v|2|1*37738615
+BinW64/HazardControlUnit=3*23953955
+R=../src/Pipeline Control & Hazard Handling/Hazard_ControlUnit.v|2
+SLP=3*23954082
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|634cd51bd99568961ae7ead46a7d39d511d2aabe9d876073b2ff35a41cdde87c875ceb9d77babc0143d04679a2169bff
+
+[Hazard_CU]
+A/Hazard_CU=22|../src/Hazard & Forwarding/Hazard_ControlUnit.v|1|1*36569150
+BinW64/Hazard_CU=3*23175958
+R=../src/Hazard & Forwarding/Hazard_ControlUnit.v|1
+SLP=3*23176077
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|39043e096f9b4f2df4e62f4388a959350f7ce5a768d781aa996f34a5bdeb297eebc6bcf762887ae61283c191eecb3e5b
+
+[ID_EX]
+A/ID_EX=22|../src/Pipeline Registers (Buffers)/ID_EX.v|2|1*37712384
+BinW64/ID_EX=3*23933135
+R=../src/Pipeline Registers (Buffers)/ID_EX.v|2
+SLP=3*23933969
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|bd10c1779e81bbbc843a8819881a1ceccb11c43924f0e0de78e0f9684892d1f2
+
+[IF_ID]
+A/IF_ID=22|../src/Pipeline Registers (Buffers)/IF_ID.v|2|1*37704787
+BinW64/IF_ID=3*23928697
+R=../src/Pipeline Registers (Buffers)/IF_ID.v|2
+SLP=3*23929181
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a129e128553cf383a30da3e0968e1bcb8deb00a5868745252a6323c587fd493c
+
+[Inst_MEM]
+A/Inst_MEM=22|../src/Memories/InstructionsMemory.v|2|1*36195558
+BinW64/Inst_MEM=3*22886637
+R=../src/Memories/InstructionsMemory.v|2
+SLP=3*22887366
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a28475ff7579c7a1613e5129f142d0f8198ec6b6a0ba330f494377b51402ce3a96f694142d893daed3baead977cc14d8
+
+[InstructionMemory]
+A/InstructionMemory=22|../src/Instruction Handling & Memory Components/InstructionsMemory.v|2|1*37732688
+BinW64/InstructionMemory=3*23948567
+R=../src/Instruction Handling & Memory Components/InstructionsMemory.v|2
+SLP=3*23949302
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b86a443a1d82ec234d09f8a4c7b8cd6b46404b5c54a2301d05949f8e3043a720f8f7d6a8326366d9ee9c5650b21addf9
+
+[InstructionMemory_tb]
+A/InstructionMemory_tb=22|../src/Instruction Handling & Memory Components/InstructionsMemory.v|12|1*37751443
+BinW64/InstructionMemory_tb=3*23964872
+R=../src/Instruction Handling & Memory Components/InstructionsMemory.v|12
+SLP=3*23965664
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b86a443a1d82ec234d09f8a4c7b8cd6b6de03e99a2c48f962b5a267789e584b1ff39c47611898035f55bdb31801ad00a
+
+[InstructionMemory_test]
+A/InstructionMemory_test=22|../src/Memories/InstructionsMemory.v|18|1*36196849
+BinW64/InstructionMemory_test=3*22887656
+R=../src/Memories/InstructionsMemory.v|18
+SLP=3*22888471
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b86a443a1d82ec234d09f8a4c7b8cd6bf6e4762a30bbda45a975fd34ca9951bbcf630e2454f71a484388b9b06da6dfd7
+
+[Kill]
+A/Kill=22|../src/Hazard & Forwarding/killUnit.v|1|1*36749579
+BinW64/Kill=3*23299698
+R=../src/Hazard & Forwarding/killUnit.v|1
+SLP=3*23300353
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|0ec0f7dc1836a463ab18ed8d682275f67449456325853e74561481e9bfbc2407
+
+[MEM_WB]
+A/MEM_WB=22|../src/Pipeline Registers (Buffers)/MEM_WB.v|2|1*37721797
+BinW64/MEM_WB=3*23937718
+R=../src/Pipeline Registers (Buffers)/MEM_WB.v|2
+SLP=3*23938212
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|39bae0a70df0b8bb15d6b08784945e2390852d1935b1b370d6ca289443af108c
+
+[MemoryStage]
+A/MemoryStage=22|../src/Pipeline Stages/Memory.v|2|1*37719719
+BinW64/MemoryStage=3*23936618
+R=../src/Pipeline Stages/Memory.v|2
+SLP=3*23937355
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|e54923374c2e702ffb170be04ddd7f0529d1e9243c43c33c634e00d8ed33e8f0aa8b69d25380fca78c34d124e029b0ad
+
+[PCControlUnit]
+A/PCControlUnit=22|../src/Control Logic/PCControlUnit.v|16|1*37729266
+BinW64/PCControlUnit=3*23946098
+R=../src/Control Logic/PCControlUnit.v|16
+SLP=3*23946778
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|ced56f9512e94fa007af14204f66d06ae99761fd475a68e0b938a1ca821be4a20d82edddaff942cbafe61a400eb14702
+
+[PCControlUnit_tb]
+A/PCControlUnit_tb=22|../src/Control Logic/PCControlUnit.v|24|1*37731127
+BinW64/PCControlUnit_tb=3*23947079
+R=../src/Control Logic/PCControlUnit.v|24
+SLP=3*23947951
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|ced56f9512e94fa007af14204f66d06ad9e54dcb2fad78937f80f7af290796a7767c59bee03f79757459c392160529a2
+
+[PC_CU]
+A/PC_CU=22|../src/ControlUnits/PC_ControlUnit.v|3|1*36488598
+BinW64/PC_CU=3*23109814
+R=../src/ControlUnits/PC_ControlUnit.v|3
+SLP=3*23111358
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|79f05a694c39ca256267333b7afb62b3a6fae85663f055c1c231ce85e1eb5219
+
+[PipelinedProcessor]
+A/PipelinedProcessor=22|../src/Top-Level Integration/PipelinedProcessor.v|2|1*37692144
+BinW64/PipelinedProcessor=3*23925527
+R=../src/Top-Level Integration/PipelinedProcessor.v|2
+SLP=3*23926167
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|905fdff4bdabbd6f736799517ba458151c0b661705c3f37d4a20336f739c0970c39495aa6b171bed5b59316899b20232
+
+[PiplinedProcessor]
+A/PiplinedProcessor=22|../src/PipelinedProcessor.v|1|1*36988643
+BinW64/PiplinedProcessor=3*23428303
+R=../src/PipelinedProcessor.v|1
+SLP=3*23428942
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|34c0409db8c28432ae0ac398da9ba1fda6b63472b4a5912c795e055267bdadcc466dc56c0e3985c50921946f73820c6b
+
+[PredicateComparator]
+A/PredicateComparator=22|../src/Basic Functional Components/PredicateComparator.v|2|1*37734076
+BinW64/PredicateComparator=3*23949598
+R=../src/Basic Functional Components/PredicateComparator.v|2
+SLP=3*23950185
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|d29bf76e19f6f2554bb4af0b872c912539a51a38b210bc407344197247952a6046dd2c4ee29debeef7e7d23f182723ee
+
+[PredicateComparator_tb]
+A/PredicateComparator_tb=22|../src/Basic Functional Components/PredicateComparator.v|11|1*37754614
+BinW64/PredicateComparator_tb=3*23968067
+R=../src/Basic Functional Components/PredicateComparator.v|11
+SLP=3*23968949
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|d29bf76e19f6f2554bb4af0b872c9125425357d3e18cd880174b67df3a2240170f85bdafb1e014449b06d76d239173ca
+
+[RegFile]
+A/RegFile=22|../src/Basic Functional Components/RegisterFile.v|1|1*37736280
+BinW64/RegFile=3*23951393
+R=../src/Basic Functional Components/RegisterFile.v|1
+SLP=3*23953096
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|d0e0049a7c15a9eb84595120644d7cdc26527262ddaa47cb266f3a3c4d9b973a1249e2b26fb7e3ddc6c041f5b90d3638
+
+[RegFile_tb]
+A/RegFile_tb=22|../src/Basic Functional Components/RegisterFile.v|37|1*37757424
+BinW64/RegFile_tb=3*23970975
+R=../src/Basic Functional Components/RegisterFile.v|37
+SLP=3*23972041
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|8d217110a8c605dbae5c66eaf5e4f7f48bb75ac5884fe1c7c0be707d61c5c7ecee67979e3198e0f302b0030f8b4768e3
+
+[RegFile_test]
+A/RegFile_test=22|../src/Components/RegisterFile.v|32|1*36218853
+BinW64/RegFile_test=3*22906710
+R=../src/Components/RegisterFile.v|32
+SLP=3*22908041
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|3b53341a4d88e7ddec99a4c6fd535830d10d224131fd95f253ab39898847d83c66eab9e200e4ddd55a5d579e595369c5
+
+[Split]
+A/Split=22|../src/Components/SplitInstruction.v|2|1*36208860
+BinW64/Split=3*22898265
+R=../src/Components/SplitInstruction.v|2
+SLP=3*22898809
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|dc43f329d335642bfadef6b332084d09f6e62aa57ae34859d34b01835bc0448e
+
+[Splitter_test]
+A/Splitter_test=22|../src/Components/SplitInstruction.v|22|1*36217066
+BinW64/Splitter_test=3*22904983
+R=../src/Components/SplitInstruction.v|22
+SLP=3*22905951
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|2f91a87d6db62a6bdf80a72e66e24141f6d1d2b1778f6bd45db9e88edf05b7475abfe7f9d8f65dbe686decd0aa98867b
+
+[Stall]
+A/Stall=22|../src/Pipeline Control & Hazard Handling/StallUnit.v|2|1*37747285
+BinW64/Stall=3*23960390
+R=../src/Pipeline Control & Hazard Handling/StallUnit.v|2
+SLP=3*23961134
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|4357bd026540eeddd1082b62b553e8ce8f9bf95aa92c7a219dbe3a178d5a42ef
+
+[Stall_tb]
+A/Stall_tb=22|../src/Pipeline Control & Hazard Handling/StallUnit.v|18|1*37748433
+BinW64/Stall_tb=3*23961437
+R=../src/Pipeline Control & Hazard Handling/StallUnit.v|18
+SLP=3*23962331
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a1d20a0aebb1bfdfc206ddd0b2b6bfe36d996d8684140c9f0ff2061b6b943ad3bdfeac5234009433f636945a4e5117f3
+
+[comparator_test]
+A/comparator_test=22|../src/Components/Comparator.v|9|1*36329764
+BinW64/comparator_test=3*22999018
+R=../src/Components/Comparator.v|9
+SLP=3*22999886
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|4fc48fb11413961fef54f8c10737be2b9953d181692122e6cc23073a9b8c9edc2e6e191aad1550393cfba62aa7077e63
+
+[control_Unit]
+A/control_Unit=22|../src/Control Logic/control_Unit.v|2|1*37724246
+BinW64/control_Unit=3*23939342
+R=../src/Control Logic/control_Unit.v|2
+SLP=3*23941183
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|6e9b4a4dd3e329d6d8c887625ee8dcea3f5a88a33de1322f92b9c9dcb287bd7f097c5005097ef85a9f3e454edd44f973
+
+[control_Unit_tb]
+A/control_Unit_tb=22|../src/Control Logic/control_Unit.v|35|1*37725957
+BinW64/control_Unit_tb=3*23943435
+R=../src/Control Logic/control_Unit.v|35
+SLP=3*23944392
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|acc58da7c76e179a742efa821b82326bf0b8f68758ec975ac2dc8fb3cbd638812513d1606ffb6a48d55f51d95ea7f010
+
+[decode]
+A/decode=22|../src/Components/SplitInstruction.v|2|1*36623171
+BinW64/decode=3*23219450
+R=../src/Components/SplitInstruction.v|2
+SLP=3*23219975
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|a2352d9517570379617fafcd704885a378ffa8d213154c58e32abda173aba494
+
+[decodeInst]
+A/decodeInst=22|../src/Instruction Handling & Memory Components/decodeInst.v|2|1*37700018
+BinW64/decodeInst=3*23926578
+R=../src/Instruction Handling & Memory Components/decodeInst.v|2
+SLP=3*23927107
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|af7516cbfdc6a673996656f23f3d62e0cd56ad7034f627ebb0567af935e6a0fa02a7ae3c485bb1c29437a40cd159d8e2
+
+[decodeInst_tb]
+A/decodeInst_tb=22|../src/Instruction Handling & Memory Components/decodeInst.v|17|1*37749648
+BinW64/decodeInst_tb=3*23962959
+R=../src/Instruction Handling & Memory Components/decodeInst.v|17
+SLP=3*23964018
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|6066e44d9546c83713cfa42144ac0d65b3c063f17b753159fd9ab014dc82d161c9cb59033e250f8dcdd39b9cfe423a90
+
+[decode_tb]
+A/decode_tb=22|../src/Components/SplitInstruction.v|17|1*36625527
+BinW64/decode_tb=3*23220366
+R=../src/Components/SplitInstruction.v|17
+SLP=3*23221422
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|ae2085c43af62ae4c2c1e4938106e5ecd3659770e5fc3243b3cd144c36981013a420a30916b3f5e435711ab58b452eff
+
+[kill]
+A/kill=22|../src/Hazard & Forwarding/killUnit.v|2|1*36493243
+BinW64/kill=3*23113428
+R=../src/Hazard & Forwarding/killUnit.v|2
+SLP=3*23114081
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|3d7e1993fb106ebfba184e91552dcbbc4e6a4ba6c92f62c563f71358c7ac5297
+
+[mux4x1]
+A/mux4x1=22|../src/Control Logic/PCControlUnit.v|2|1*37727929
+BinW64/mux4x1=3*23945086
+R=../src/Control Logic/PCControlUnit.v|2
+SLP=3*23945752
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|e6b717cacdef1e1cfddf87fa026ec1011bf7180c1d10df757ab9c3c05d70c982
+
+[run]
+A/run=22|../src/Top-Level Integration/PipelinedProcessor.v|84|1*37723400
+BinW64/run=3*23938472
+R=../src/Top-Level Integration/PipelinedProcessor.v|84
+SLP=3*23939081
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|2e5e3d87bac3ce369d57b72c3a4b41d3a42a5aa59378eee1ca14d06c925d5ecc
+
+[tb_ALU]
+A/tb_ALU=22|../src/Components/ALU.v|20|1*36500388
+BinW64/tb_ALU=3*23119185
+R=../src/Components/ALU.v|20
+SLP=3*23120169
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|abfc6c9577eac6d45c897981b3d310e5ad84617b1d9ff78e8953147c0868b566
+
+[~U]
+$root=12|0*10747431|
+ALU=12|0*10754157|
+ALU_tb=12|0*10756557||0x10
+ALU_test=12|0*10013262||0x10
+Comparator_EQ=12|0*10012791|
+DataMemory=12|0*10754366|
+DataMemory_tb=12|0*10755848||0x10
+DataMemory_test=12|0*10107093||0x10
+Data_MEM=12|0*10106851|
+DecodeStage=12|0*10749272|
+EX_MEM=12|0*10198831|
+EX_Mem=12|0*10750483|
+ExecutionStage=12|0*10750148|
+Extend=12|0*10753317|
+Extender_tb=12|0*10756217||0x10
+Extender_test=12|0*10013771||0x10
+FetchStage=12|0*10748673|
+ForwardingUnit=12|0*10754613|
+ForwardingUnit_tb=12|0*10754902||0x10
+Forwarding_Unit=12|0*10209069|
+HazardControlUnit=12|0*10753803|
+Hazard_CU=12|0*10213414|
+ID_EX=12|0*10749796|
+IF_ID=12|0*10749014|
+Inst_MEM=12|0*10010060|
+InstructionMemory=12|0*10752852|
+InstructionMemory_tb=12|0*10755658||0x10
+InstructionMemory_test=12|0*10010267||0x10
+Kill=12|0*10337307|
+MEM_WB=12|0*10751096|
+MemoryStage=12|0*10750796|
+PCControlUnit=12|0*10752392|
+PCControlUnit_tb=12|0*10752658||0x10
+PC_CU=12|0*10157175|
+PipelinedProcessor=12|0*10748013|
+PiplinedProcessor=12|0*10437589||0x10
+PredicateComparator=12|0*10753077|
+PredicateComparator_tb=12|0*10756023||0x10
+RegFile=12|0*10753527|
+RegFile_tb=12|0*10756388||0x10
+RegFile_test=12|0*10013599||0x10
+Split=12|0*10012324|
+Splitter_test=12|0*10013425||0x10
+Stall=12|0*10755085|
+Stall_tb=12|0*10755318||0x10
+comparator_test=12|0*10092287||0x10
+control_Unit=12|0*10751677|
+control_Unit_tb=12|0*10751983||0x10
+decode=12|0*10254128|
+decodeInst=12|0*10748408|
+decodeInst_tb=12|0*10755483||0x10
+decode_tb=12|0*10254386||0x10
+kill=12|0*10157973|
+mux4x1=12|0*10752162|
+run=12|0*10751353||0x10
+tb_ALU=12|0*10159157||0x10
